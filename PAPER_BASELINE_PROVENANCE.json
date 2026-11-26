@@ -1,0 +1,11 @@
+{
+  "proposal": {"id": "mr_sjpa_proposal", "display_name": "Proposal method", "config": "ultralytics/cfg/models/etfnet/proposal.yaml", "modality": "RGB-IR"},
+  "paper_baselines": [
+    {"id":"etfnet_official_paper", "name":"ETFNet", "paper":"ETFNet: An efficient transformer-based RGB-IR fusion network for UAV object detection", "venue":"Information Fusion", "doi":"10.1016/j.inffus.2026.104658", "source":"https://github.com/lansimtech/ETFNet", "implementation":"authors' source", "modality":"RGB-IR", "geometry":"OBB"},
+    {"id":"c2former_obb", "name":"C2Former", "paper":"C2Former: Calibrated and Complementary Transformer for RGB-Infrared Object Detection", "venue":"IEEE TGRS, 2024", "doi":"10.1109/TGRS.2024.3376819", "source":"https://github.com/yuanmaoxun/C2Former", "implementation":"authors' source", "modality":"RGB-IR", "geometry":"OBB"},
+    {"id":"s2anet_rgb", "name":"S2A-Net", "paper":"Align Deep Features for Oriented Object Detection", "venue":"IEEE TGRS", "doi":"10.1109/TGRS.2021.3062048", "source":"https://github.com/open-mmlab/mmrotate", "authors_source":"https://github.com/csuhan/s2anet", "implementation":"OpenMMLab MMRotate v0.3.4 published-model implementation", "modality":"RGB-only", "geometry":"OBB"},
+    {"id":"oriented_rcnn_rgb", "name":"Oriented R-CNN", "paper":"Oriented R-CNN for Object Detection", "venue":"ICCV 2021", "doi":"10.1109/ICCV48922.2021.00350", "source":"https://github.com/open-mmlab/mmrotate", "implementation":"OpenMMLab MMRotate v0.3.4 published-model implementation", "modality":"RGB-only", "geometry":"OBB"}
+  ],
+  "status":"Paper identities and source repositories checked on the web. Actual external checkout and GPU execution not verified in delivery environment.",
+  "policy":"No dummy baselines. Raw concatenation is an internal ablation only. Compare RGB-only references separately from paired fusion methods when interpreting results. All results must come from real predictions and checkpoints."
+}
